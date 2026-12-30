@@ -4,7 +4,7 @@
 This Power BI dashboard analyzes weekly branch performance for an insurance business across three income classes (**Cross Sell**, **New**, and **Renewal**). It tracks target achievement, invoicing conversion, account executive activity, and the open sales pipeline.
 
 ## Dashboard Preview
-![Weekly Branch Insurance Dashboard](images/dashboard_preview.png)
+<img width="1341" height="807" alt="Screenshot 2026-12-30 173841" src="https://github.com/user-attachments/assets/bda87e4c-bd38-4bbb-b01a-304096fbde37" />
 
 ## Key Metrics & Insights
 * **Renewal Outperformance:** The Renewal segment exceeded its target of **12.3M**, achieving **18.5M** (**150.23%** placed achievement) with **8.2M** invoiced (**66.92%**).
